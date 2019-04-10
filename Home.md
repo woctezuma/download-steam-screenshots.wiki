@@ -1,0 +1,1 @@
+To retrieve Steam games with similar store screenshots, image features are i) extracted by a neural net, ii) processed (via concatenation or pooling), iii) matched based on cosine similarity.
