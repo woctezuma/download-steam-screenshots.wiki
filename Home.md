@@ -4,6 +4,8 @@ The recommended visualization is "**screenshots linked to the store**": the matc
 
 These pages contain many images, which can be slow to load for limited Internet bandwidth.
 
+An in-depth commentary is provided [here](Commentary).
+
 ## Based on the concatenation of raw features
 
 Results based on the concatenation of raw features, which are matched with cosine similarity:
