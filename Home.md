@@ -1,8 +1,8 @@
 # Results
 
-The linked pages contain many images, which can be slow to load depending on your Internet bandwidth.
-
 The recommended visualization is "**screenshots linked to the store**": screenshots are input of the algorithm.
+
+These pages contain many images, which can be slow to load depending on your Internet bandwidth.
 
 ## Based on the concatenation of raw features
 
