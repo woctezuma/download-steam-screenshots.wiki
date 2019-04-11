@@ -1403,3 +1403,115 @@ Query appID: 242760 ([The Forest](https://store.steampowered.com/app/242760))
 [<img alt="Leo’s Fortune - HD Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/355630.jpg" width="150">](https://store.steampowered.com/app/355630)
 [<img alt="Dimensity" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/46720.jpg" width="150">](https://store.steampowered.com/app/46720)
 [<img alt="Painkiller: Recurring Evil" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/206760.jpg" width="150">](https://store.steampowered.com/app/206760)
+
+
+Query appID: 620 ([Portal 2](https://store.steampowered.com/app/620))
+
+[<img alt="Portal 2" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/620.jpg" width="150">](https://store.steampowered.com/app/620)
+[<img alt="Portal 2" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/620.jpg" width="150">](https://store.steampowered.com/app/659)
+[<img alt="Nevermind" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/342260.jpg" width="150">](https://store.steampowered.com/app/342260)
+[<img alt="Bulletstorm: Full Clip Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/501590.jpg" width="150">](https://store.steampowered.com/app/501590)
+[<img alt="Junkyard Simulator" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/671970.jpg" width="150">](https://store.steampowered.com/app/671970)
+[<img alt="SINNER: Sacrifice for Redemption" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/691280.jpg" width="150">](https://store.steampowered.com/app/691280)
+[<img alt="STONEBOND: The Gargoyle's Domain" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/524240.jpg" width="150">](https://store.steampowered.com/app/524240)
+[<img alt="Shores Unknown" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/899460.jpg" width="150">](https://store.steampowered.com/app/899460)
+[<img alt="Lair of the Titans" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/796800.jpg" width="150">](https://store.steampowered.com/app/796800)
+[<img alt="Shivering Sky" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/1014100.jpg" width="150">](https://store.steampowered.com/app/1014100)
+Elapsed time: 0.12 s
+
+Query appID: 364470 ([The Elder Scrolls®: Legends™](https://store.steampowered.com/app/364470))
+
+[<img alt="The Elder Scrolls®: Legends™" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/364470.jpg" width="150">](https://store.steampowered.com/app/364470)
+[<img alt="Supposedly Wonderful Future" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/719210.jpg" width="150">](https://store.steampowered.com/app/719210)
+[<img alt="Catify VR" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/815320.jpg" width="150">](https://store.steampowered.com/app/815320)
+[<img alt="Dwingle : B.O.T" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/535650.jpg" width="150">](https://store.steampowered.com/app/535650)
+[<img alt="Lucidity™" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/32410.jpg" width="150">](https://store.steampowered.com/app/32410)
+[<img alt="Jack Orlando: Director's Cut" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/253960.jpg" width="150">](https://store.steampowered.com/app/253960)
+[<img alt="The Walking Zombie: Dead City" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/746140.jpg" width="150">](https://store.steampowered.com/app/746140)
+[<img alt="TEOT - The End OF Tomorrow" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/529280.jpg" width="150">](https://store.steampowered.com/app/529280)
+[<img alt="Eye in the Sky" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/566700.jpg" width="150">](https://store.steampowered.com/app/566700)
+[<img alt="The Otherside: Realm of Eons" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/47520.jpg" width="150">](https://store.steampowered.com/app/47520)
+Elapsed time: 0.13 s
+
+Query appID: 504230 ([Celeste](https://store.steampowered.com/app/504230))
+
+[<img alt="Celeste" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/504230.jpg" width="150">](https://store.steampowered.com/app/504230)
+[<img alt="DEEP SPACE | Space-Platformer" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/853040.jpg" width="150">](https://store.steampowered.com/app/853040)
+[<img alt="StageX" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/630280.jpg" width="150">](https://store.steampowered.com/app/630280)
+[<img alt="Spectre" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/314950.jpg" width="150">](https://store.steampowered.com/app/314950)
+[<img alt="EPOCH" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/270510.jpg" width="150">](https://store.steampowered.com/app/270510)
+[<img alt="Ladykiller in a Bind" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/560000.jpg" width="150">](https://store.steampowered.com/app/560000)
+[<img alt="Simon the Sorcerer: 25th Anniversary Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/674150.jpg" width="150">](https://store.steampowered.com/app/674150)
+[<img alt="Shards of Azuria" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/498340.jpg" width="150">](https://store.steampowered.com/app/498340)
+[<img alt="Oh...Sir! The Hollywood Roast" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/575330.jpg" width="150">](https://store.steampowered.com/app/575330)
+[<img alt="Christmas Tina ‐‐泡沫冬景‐‐" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/1049100.jpg" width="150">](https://store.steampowered.com/app/1049100)
+Elapsed time: 0.12 s
+
+Query appID: 583950 ([Artifact](https://store.steampowered.com/app/583950))
+
+[<img alt="Artifact" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/583950.jpg" width="150">](https://store.steampowered.com/app/583950)
+[<img alt="Lethal League Blaze" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/553310.jpg" width="150">](https://store.steampowered.com/app/553310)
+[<img alt="Joe Danger 2: The Movie" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/242110.jpg" width="150">](https://store.steampowered.com/app/242110)
+[<img alt="Economic Conquest" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/576320.jpg" width="150">](https://store.steampowered.com/app/576320)
+[<img alt="Varenje" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/460060.jpg" width="150">](https://store.steampowered.com/app/460060)
+[<img alt="Malzbie's Pinball Collection" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/729580.jpg" width="150">](https://store.steampowered.com/app/729580)
+[<img alt="Heart of Moon : The Mask of Seasons" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/976960.jpg" width="150">](https://store.steampowered.com/app/976960)
+[<img alt="Varenje: Collector`s Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/961960.jpg" width="150">](https://store.steampowered.com/app/961960)
+[<img alt="Entwined: Strings of Deception" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/645420.jpg" width="150">](https://store.steampowered.com/app/645420)
+[<img alt="60 Seconds!" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/368360.jpg" width="150">](https://store.steampowered.com/app/368360)
+Elapsed time: 0.12 s
+
+Query appID: 646570 ([Slay the Spire](https://store.steampowered.com/app/646570))
+
+[<img alt="Slay the Spire" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/646570.jpg" width="150">](https://store.steampowered.com/app/646570)
+[<img alt="Endless Battle" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/895150.jpg" width="150">](https://store.steampowered.com/app/895150)
+[<img alt="Terra Tanks: Defenders of the Earth" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/747820.jpg" width="150">](https://store.steampowered.com/app/747820)
+[<img alt="Runewards: Strategy Card Game" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/636560.jpg" width="150">](https://store.steampowered.com/app/636560)
+[<img alt="MAGIX Video Pro X10 Steam Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/866130.jpg" width="150">](https://store.steampowered.com/app/866130)
+[<img alt="Love Esquire - Dating Sim/RPG/Visual Novel" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/849740.jpg" width="150">](https://store.steampowered.com/app/849740)
+[<img alt="Christmas Tina ‐‐泡沫冬景‐‐" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/1049100.jpg" width="150">](https://store.steampowered.com/app/1049100)
+[<img alt="Music Band Manager" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/730410.jpg" width="150">](https://store.steampowered.com/app/730410)
+[<img alt="Dead Drop" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/587970.jpg" width="150">](https://store.steampowered.com/app/587970)
+[<img alt="Thrust & Shoot : Flight School" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/663100.jpg" width="150">](https://store.steampowered.com/app/663100)
+Elapsed time: 0.12 s
+
+Query appID: 863550 ([HITMAN™ 2](https://store.steampowered.com/app/863550))
+
+[<img alt="HITMAN™ 2" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/863550.jpg" width="150">](https://store.steampowered.com/app/863550)
+[<img alt="Painkiller Overdose" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/3270.jpg" width="150">](https://store.steampowered.com/app/3270)
+[<img alt="Dracula 4 and  5 - Special Steam Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/279560.jpg" width="150">](https://store.steampowered.com/app/279560)
+[<img alt="Fight the Horror" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/857600.jpg" width="150">](https://store.steampowered.com/app/857600)
+[<img alt="Hermodr" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/490360.jpg" width="150">](https://store.steampowered.com/app/490360)
+[<img alt="We Happy Few" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/320240.jpg" width="150">](https://store.steampowered.com/app/320240)
+[<img alt="Medusa's Labyrinth VR" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/624560.jpg" width="150">](https://store.steampowered.com/app/624560)
+[<img alt="Wizard Street" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/872330.jpg" width="150">](https://store.steampowered.com/app/872330)
+[<img alt="Dark Shadows - Army of Evil" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/280640.jpg" width="150">](https://store.steampowered.com/app/280640)
+[<img alt="Bubonic: Outbreak" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/322430.jpg" width="150">](https://store.steampowered.com/app/322430)
+Elapsed time: 0.12 s
+
+Query appID: 794600 ([LET IT DIE](https://store.steampowered.com/app/794600))
+
+[<img alt="LET IT DIE" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/794600.jpg" width="150">](https://store.steampowered.com/app/794600)
+[<img alt="Hidden Expedition: The Crown of Solomon Collector's Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/465990.jpg" width="150">](https://store.steampowered.com/app/465990)
+[<img alt="Empress Of The Deep" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/299150.jpg" width="150">](https://store.steampowered.com/app/299150)
+[<img alt="Dark Strokes: The Legend of the Snow Kingdom Collector’s Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/765690.jpg" width="150">](https://store.steampowered.com/app/765690)
+[<img alt="Mage's Initiation: Reign of the Elements" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/270610.jpg" width="150">](https://store.steampowered.com/app/270610)
+[<img alt="Train Mechanic Simulator 2017" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/538810.jpg" width="150">](https://store.steampowered.com/app/538810)
+[<img alt="Vermillion Watch: Moorgate Accord Collector's Edition" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/485290.jpg" width="150">](https://store.steampowered.com/app/485290)
+[<img alt="True Fear: Forsaken Souls" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/440420.jpg" width="150">](https://store.steampowered.com/app/440420)
+[<img alt="Black Viper: Sophia's Fate" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/322990.jpg" width="150">](https://store.steampowered.com/app/322990)
+[<img alt="Rise of the Triad" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/217140.jpg" width="150">](https://store.steampowered.com/app/217140)
+Elapsed time: 0.18 s
+
+Query appID: 814380 ([Sekiro™: Shadows Die Twice](https://store.steampowered.com/app/814380))
+
+[<img alt="Sekiro™: Shadows Die Twice" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/814380.jpg" width="150">](https://store.steampowered.com/app/814380)
+[<img alt="Mad Max" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/234140.jpg" width="150">](https://store.steampowered.com/app/234140)
+[<img alt="Curious Expedition 2" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/1040230.jpg" width="150">](https://store.steampowered.com/app/1040230)
+[<img alt="Grounds of Glory" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/869120.jpg" width="150">](https://store.steampowered.com/app/869120)
+[<img alt="Industries of Titan" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/427940.jpg" width="150">](https://store.steampowered.com/app/427940)
+[<img alt="Creativerse" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/280790.jpg" width="150">](https://store.steampowered.com/app/280790)
+[<img alt="Oceanhorn: Monster of Uncharted Seas" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/339200.jpg" width="150">](https://store.steampowered.com/app/339200)
+[<img alt="Warhalla" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/852420.jpg" width="150">](https://store.steampowered.com/app/852420)
+[<img alt="Star Hunter VR" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/603490.jpg" width="150">](https://store.steampowered.com/app/603490)
+[<img alt="Einar" src="https://raw.githubusercontent.com/woctezuma/download-steam-screenshots-data/master/screenshot_0_thumbnail/674400.jpg" width="150">](https://store.steampowered.com/app/674400)
