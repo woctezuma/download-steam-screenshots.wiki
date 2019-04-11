@@ -1,9 +1,7 @@
 This page lists the top 100 most played Steam games in the past two weeks (March 28th - April 10th, 2019).
 For each "query" game, games with the most similar first Steam screenshot are retrieved according to cosine similarity.
 
-NB: Unless the query is not available in my region, e.g. "TERA", the most similar banner should be the query's banner.
-
-NB²: You might want to zoom in by scrolling the mouse wheel while holding "Ctrl".
+NB: You might want to zoom in by scrolling the mouse wheel while holding "Ctrl".
 
 Query appID: 570 ([Dota 2](https://store.steampowered.com/app/570))
 
