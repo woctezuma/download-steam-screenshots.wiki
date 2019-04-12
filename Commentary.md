@@ -9,6 +9,12 @@ For each game, retrieved screenshots are shown, from left to right and from top 
 
 The perspective of the scene is often similar in matched screenshots.
 Moreover, the points of interest, e.g. the main character, are often located in the same position in the matched images.
+The images show meaningful similarities in terms of:
+
+- view: first-person, isometric, 2D, etc.,
+- texture: grass, foam, clouds, fireworks, lasers, lights, tiles,
+- image content: trees, water, buildings, cars, planes, doorways, windows, hands, moon-like white disk,
+- game coating: a main screen, black stripes.
 
 Top-down view, with a focal point in the center, with water and grass:
 ![Dota 2](img/xCwiFaO.jpg)
@@ -93,8 +99,8 @@ Clicker games:
 Main menu and awards:
 ![Life is Strange](img/c3bxOa9.png)
 
-Hands!
-![A Story About My Uncle](img/IkQV4Bf.png)
+Hands, moon:
+![A Story About My Uncle](img/0wa87W1.png)
 
 RTS:
 ![Age of Empires](img/Z3EwDu5.jpg)
@@ -127,6 +133,8 @@ Landscape with trees:
 ![Sekiro](img/DcO6VOC.png)
 
 ## Average pooling
+
+Similar results.
 
 Area of effect:
 ![Dota 2](img/fv56qAC.jpg)
@@ -256,6 +264,8 @@ Black shape on a white foggy background:
 ![Celeste](img/GKj7raP.png)
 
 ## Maximum pooling
+
+Similar results.
 
 Fireworks:
 ![H1Z1](img/2i0IEoR.png)
